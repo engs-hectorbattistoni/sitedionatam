@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Festival Music </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Festival Music </h1>
+    <p>O maior evento musical do ano!</p>
+</header>
+
+<section>
+    <h2>Sobre o Evento</h2>
+    <img src="https://via.placeholder.com/900x400.png?text=Festival+Music+Night" alt="Imagem do Evento">
+    
+    <h3>Vídeo Promocional</h3>
+    
+     <div class="video-wrapper">
+        <iframe 
+            src="https://www.youtube.com/embed/gEPmA3USJdI"
+            title="Vídeo Promocional"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    
+
+<section>
+    <h2>Programação de Shows</h2>
+    <table>
+        <tr>
+            <th>Horário</th>
+            <th>Artista</th>
+            <th>Palco</th>
+        </tr>
+        <tr>
+            <td>18:00</td>
+            <td>Banda Djavan</td>
+            <td>Palco Principal</td>
+        </tr>
+        <tr>
+            <td>19:30</td>
+            <td>DJ Madruga</td>
+            <td>Palco Eletrônico</td>
+        </tr>
+        <tr>
+            <td>21:00</td>
+            <td>Rock classico</td>
+            <td>Palco Principal</td>
+        </tr>
+        <tr>
+            <td>22:30</td>
+            <td>Sertanejo universitário</td>
+            <td>Palco Urban</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Inscrição para o Evento</h2>
+    <form>
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <label>E-mail:</label>
+        <input type="email" name="email" required>
+
+        <label>Telefone:</label>
+        <input type="tel" name="telefone" required>
+
+        <div class="radio-group">
+            <p>Tipo de Ingresso:</p>
+            <input type="radio" id="pista" name="ingresso" value="Pista" required>
+            <label for="pista">Pista</label><br>
+
+            <input type="radio" id="vip" name="ingresso" value="VIP">
+            <label for="vip">VIP</label><br>
+
+            <input type="radio" id="camarote" name="ingresso" value="Camarote">
+            <label for="camarote">Camarote</label>
+        </div>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="updates" name="updates">
+            <label for="updates">Receber atualizações por e-mail</label>
+        </div>
+
+        <button type="submit">Enviar Inscrição</button>
+    </form>
+</section>
+
+</body>
+</html>
